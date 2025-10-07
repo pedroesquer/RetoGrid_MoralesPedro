@@ -1,0 +1,89 @@
+:root{
+    --background: #2B2D42;
+    --hot-pink: #F51AA4;
+    --silver: #C2C1C2;
+    --lime: #B5F44A;
+    --mint: #70EE9C;
+    --orchid: #E07BE0;
+    --bright-blue:#3454D1;
+    --lilac: #BE97C6;
+    --flamingo: #FC6471;
+    --turquoise: #55D6BE;
+    --flame: #EC4E20;
+    --yellow: #FFE066;
+    --ultra-violet: #694ABF;
+    --showgirl: #E98A15;
+    --evermore: #AF9164;
+    --salmon: #FFA5AB;
+
+}
+
+body{
+    background-color: var(--background);
+}
+
+
+.retogrid{
+    display: grid;
+    width: 80%;
+    margin: auto;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 5em 5em 5em 5em 5em 5em 5em 5em 5em;
+    gap: 10px;
+}
+
+.hot-pink{
+    background-color: var(--hot-pink);
+    grid-column-start: 1;
+    grid-column-end: 5;
+    align-content: center;
+}
+
+.lime{
+    background-color: var(--lime);
+    grid-column-start: 1;
+    grid-column-end: 5;
+    align-items: center;
+}
+
+.mint{
+    background-color: var(--mint);
+    grid-row-start: 3;
+    grid-row-end: 9;
+    align-content: center;
+}
+
+.orchid{
+    background-color: var(--orchid);
+    grid-column-start: 2;
+    grid-column-end: 5;
+    grid-row-start: 3;
+    grid-row-end:6;
+    align-content: center;
+}
+
+.bright-blue{
+    background-color: var(--bright-blue);
+    grid-column-start: 2;
+    grid-column-end: 5;
+    grid-row-start: 6;
+    grid-row-end: 9;
+    align-content: center;
+}
+
+.lilac{
+    background-color: var(--lilac);
+    grid-column-start: 1;
+    grid-column-end: 5;
+    align-content: center;
+}
+
+
+p{
+    color: white;
+    font-size: 1.5em;
+    text-align: center;
+    font-weight: bold;
+}
+
+
